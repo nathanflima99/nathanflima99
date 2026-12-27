@@ -22,11 +22,19 @@ At **E&S Sistemas Elétricos** in Guarulhos, Brazil, I work on protection, testi
 
 In a trial with synthetic data, a local **Qwen** model reproduced the connections between five supported components. The network check then caught a transformer with no power rating, voltages or impedance. The system blocked the study and listed the missing nameplate data for the field crew.
 
-## ES-Platform & Volt · Applied AI
+## Volt · AI agent for engineering operations
 
-I’m building a multi-tenant ERP that connects quotations, customer conversations, scheduling and work orders. Each job has a Kanban board where the team tracks tasks, equipment and deadlines.
+I’m developing **Volt** at E&S to help the team move from a quotation to a field job. Volt is the project’s internal name. The agent can find similar past quotations and check a work order’s Kanban board in **ES-Platform**.
 
-**Volt** can check what’s pending on a job and propose updates to its board. Of its 46 board tools, 12 read data and 34 make changes. Every change requires human approval and runs with the requesting user’s permissions.
+![Volt answers questions about pending tasks. Updating a task requires human approval.](assets/volt.svg)
+
+> “Which tests are still pending on this job?”
+
+Volt reads the board to answer. If a technician asks it to move a relay test to *In progress*, Volt proposes the change and waits for approval. The technician’s permissions still apply.
+
+### ES-Platform · Field service management
+
+I’m migrating our ERP from Streamlit and SQLite to FastAPI, Next.js and PostgreSQL. That means preserving how the team prices work, follows up on quotations, syncs sales with Conta Azul and schedules field crews. Each job has its own board for tasks, equipment and deadlines.
 
 ## FleetBox · Embedded systems
 

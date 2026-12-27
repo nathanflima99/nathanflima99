@@ -22,11 +22,19 @@ Na **E&S Sistemas Elétricos**, em Guarulhos (SP), trabalho com proteção, ensa
 
 Em um teste com dados simulados, o modelo **Qwen** rodando localmente reproduziu as ligações entre cinco componentes compatíveis. Na verificação da rede, o sistema identificou um transformador sem dados de potência, tensões e impedância e bloqueou o estudo. Assim, a equipe de campo saberia exatamente quais dados de placa ainda faltavam.
 
-## ES-Platform e Volt · IA aplicada
+## Volt · Agente de IA para serviços de engenharia
 
-Estou desenvolvendo um ERP que atende várias empresas e integra orçamentos, conversas com clientes, agenda e ordens de serviço. Cada serviço tem um quadro Kanban onde a equipe acompanha tarefas, equipamentos e prazos.
+Desenvolvo o **Volt** na E&S para ajudar a equipe desde o orçamento até a execução em campo. Volt é o nome interno do projeto. O agente consegue localizar orçamentos semelhantes e consultar o quadro Kanban de cada ordem de serviço na **ES-Platform**.
 
-O **Volt** pode consultar as pendências de um serviço e propor alterações no quadro. Das 46 ferramentas dedicadas aos quadros, 12 são de consulta e 34 de alteração. Toda alteração exige aprovação humana e respeita as permissões de quem a solicitou.
+![O Volt consulta as pendências de um serviço. Para atualizar uma tarefa, é preciso que uma pessoa aprove a mudança.](assets/volt-pt.svg)
+
+> “Quais ensaios ainda estão pendentes neste serviço?”
+
+O Volt consulta o quadro para responder. Se o técnico pedir para mover o ensaio de um relé para *Em andamento*, o Volt propõe a alteração e aguarda aprovação. As permissões do técnico continuam valendo.
+
+### ES-Platform · Gestão de serviços de campo
+
+Estou migrando o ERP da E&S de Streamlit e SQLite para FastAPI, Next.js e PostgreSQL. Um dos desafios é preservar as regras de formação de preços, acompanhamento de propostas, sincronização de vendas com o Conta Azul e agendamento das equipes. Cada serviço tem seu próprio quadro de tarefas, equipamentos e prazos.
 
 ## FleetBox · Sistemas embarcados
 
